@@ -1,4 +1,4 @@
-/
+
 #ifndef MAPPE_GAME_HPP
 #define MAPPE_GAME_HPP
 
