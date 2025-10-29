@@ -1,0 +1,8 @@
+//
+// Created by tw123 on 10/29/2025.
+//
+
+#ifndef MAPPE_GAMEOBJECT_HPP
+#define MAPPE_GAMEOBJECT_HPP
+
+#endif //MAPPE_GAMEOBJECT_HPP

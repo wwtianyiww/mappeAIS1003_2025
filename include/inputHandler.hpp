@@ -1,0 +1,8 @@
+//
+// Created by tw123 on 10/29/2025.
+//
+
+#ifndef MAPPE_INPUTHANDLER_HPP
+#define MAPPE_INPUTHANDLER_HPP
+
+#endif //MAPPE_INPUTHANDLER_HPP
